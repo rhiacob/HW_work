@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
+<title>WA-01 SRAM architecture</title>
+<desc>Ten SRAM banks feed two paired-dot columns. Activation banks A and B alternate across eight layer windows.</desc>
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="10" refY="5.5" orient="auto"><path d="M0 0L11 5.5L0 11Z" fill="#526580"/></marker></defs>
+<rect x="0" y="0" width="1600" height="1050" rx="0" fill="#f3f6fb" stroke="none"/>
+<text x="42" y="63" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="45" font-weight="700">WA-01 SRAM architecture</text>
+<text x="44" y="99" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="22" font-weight="400">20,480 writable bits   ·   320 bits per read cycle   ·   113 cycles per inference at 125 MHz</text>
+<rect x="40" y="128" width="1520" height="586" rx="11" fill="#ffffff" stroke="#d5dfeb"/>
+<text x="64" y="164" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="25" font-weight="700">Parameter path</text>
+<text x="64" y="191" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400">Ten 64 × 32 SRAM banks share a 6-bit prefetch address.</text>
+<rect x="64" y="215" width="196" height="34" rx="6" fill="#e7f6f7" stroke="#006b78"/>
+<text x="76" y="238" fill="#006b78" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Bank 0   ·   32-bit weights</text>
+<path d="M260 232H286" fill="none" stroke="#006b78" stroke-width="2"/>
+<rect x="64" y="255" width="196" height="34" rx="6" fill="#e7f6f7" stroke="#006b78"/>
+<text x="76" y="278" fill="#006b78" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Bank 1   ·   32-bit weights</text>
+<path d="M260 272H286" fill="none" stroke="#006b78" stroke-width="2"/>
+<rect x="64" y="295" width="196" height="34" rx="6" fill="#e7f6f7" stroke="#006b78"/>
+<text x="76" y="318" fill="#006b78" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Bank 2   ·   32-bit weights</text>
+<path d="M260 312H286" fill="none" stroke="#006b78" stroke-width="2"/>
+<rect x="64" y="335" width="196" height="34" rx="6" fill="#e7f6f7" stroke="#006b78"/>
+<text x="76" y="358" fill="#006b78" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Bank 3   ·   32-bit weights</text>
+<path d="M260 352H286" fill="none" stroke="#006b78" stroke-width="2"/>
+<rect x="64" y="375" width="196" height="34" rx="6" fill="#e7f6f7" stroke="#006b78"/>
+<text x="76" y="398" fill="#006b78" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Bank 8   ·   32-bit bias</text>
+<path d="M260 392H286" fill="none" stroke="#006b78" stroke-width="2"/>
+<path d="M286 232V392" fill="none" stroke="#006b78" stroke-width="2"/>
+<path d="M286 313H320" fill="none" stroke="#006b78" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="322" y="266" width="222" height="94" rx="11" fill="#e7f6f7" stroke="#006b78"/>
+<text x="338" y="297" fill="#006b78" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700">Parameter register</text>
+<text x="338" y="325" fill="#006b78" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">128 weight + 32 bias bits</text>
+<text x="338" y="347" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Second read stage</text>
+<path d="M544 313H582" fill="none" stroke="#006b78" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="584" y="266" width="244" height="94" rx="11" fill="#e7f6f7" stroke="#006b78"/>
+<text x="600" y="297" fill="#006b78" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700">Paired-dot column 0</text>
+<text x="600" y="325" fill="#006b78" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="400">16 products → reduction + bias</text>
+<path d="M828 313H879" fill="none" stroke="#006b78" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="64" y="455" width="196" height="34" rx="6" fill="#fff0e7" stroke="#a64a1f"/>
+<text x="76" y="478" fill="#a64a1f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Bank 4   ·   32-bit weights</text>
+<path d="M260 472H286" fill="none" stroke="#a64a1f" stroke-width="2"/>
+<rect x="64" y="495" width="196" height="34" rx="6" fill="#fff0e7" stroke="#a64a1f"/>
+<text x="76" y="518" fill="#a64a1f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Bank 5   ·   32-bit weights</text>
+<path d="M260 512H286" fill="none" stroke="#a64a1f" stroke-width="2"/>
+<rect x="64" y="535" width="196" height="34" rx="6" fill="#fff0e7" stroke="#a64a1f"/>
+<text x="76" y="558" fill="#a64a1f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Bank 6   ·   32-bit weights</text>
+<path d="M260 552H286" fill="none" stroke="#a64a1f" stroke-width="2"/>
+<rect x="64" y="575" width="196" height="34" rx="6" fill="#fff0e7" stroke="#a64a1f"/>
+<text x="76" y="598" fill="#a64a1f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Bank 7   ·   32-bit weights</text>
+<path d="M260 592H286" fill="none" stroke="#a64a1f" stroke-width="2"/>
+<rect x="64" y="615" width="196" height="34" rx="6" fill="#fff0e7" stroke="#a64a1f"/>
+<text x="76" y="638" fill="#a64a1f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Bank 9   ·   32-bit bias</text>
+<path d="M260 632H286" fill="none" stroke="#a64a1f" stroke-width="2"/>
+<path d="M286 472V632" fill="none" stroke="#a64a1f" stroke-width="2"/>
+<path d="M286 553H320" fill="none" stroke="#a64a1f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="322" y="506" width="222" height="94" rx="11" fill="#fff0e7" stroke="#a64a1f"/>
+<text x="338" y="537" fill="#a64a1f" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700">Parameter register</text>
+<text x="338" y="565" fill="#a64a1f" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">128 weight + 32 bias bits</text>
+<text x="338" y="587" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Second read stage</text>
+<path d="M544 553H582" fill="none" stroke="#a64a1f" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="584" y="506" width="244" height="94" rx="11" fill="#fff0e7" stroke="#a64a1f"/>
+<text x="600" y="537" fill="#a64a1f" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700">Paired-dot column 1</text>
+<text x="600" y="565" fill="#a64a1f" font-family="DejaVu Sans,sans-serif" font-size="14" font-weight="400">16 products → reduction + bias</text>
+<path d="M828 553H879" fill="none" stroke="#a64a1f" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="63" y="678" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400">The SRAM output is registered. The parameter register preserves the second read stage.</text>
+<rect x="881" y="265" width="247" height="337" rx="11" fill="#f8fafc" stroke="#d5dfeb"/>
+<text x="900" y="301" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="21" font-weight="700">Retire two results</text>
+<text x="900" y="348" fill="#6245a3" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Windows 0–6</text>
+<text x="900" y="375" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400">Quantize to INT8</text>
+<text x="900" y="421" fill="#6245a3" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Window 7</text>
+<text x="900" y="448" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400">Store final 32-bit logits</text>
+<text x="900" y="484" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400">16 logits per inference</text>
+<rect x="1194" y="214" width="339" height="408" rx="11" fill="#f4effd" stroke="#bfb0df"/>
+<text x="1212" y="250" fill="#6245a3" font-family="DejaVu Sans,sans-serif" font-size="24" font-weight="700">Activation windows</text>
+<text x="1212" y="281" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400">Two physical banks · 16 × INT8 each</text>
+<rect x="1212" y="305" width="141" height="48" rx="11" fill="#ffffff" stroke="#bfb0df"/>
+<rect x="1372" y="305" width="143" height="48" rx="11" fill="#ffffff" stroke="#bfb0df"/>
+<text x="1240" y="336" fill="#6245a3" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700">Bank A</text>
+<text x="1402" y="336" fill="#6245a3" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="700">Bank B</text>
+<text x="1212" y="391" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400">Read one bank for both columns</text>
+<text x="1212" y="430" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400">Write hidden results to the other</text>
+<text x="1212" y="467" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400">Swap roles at each layer boundary</text>
+<text x="1212" y="514" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400">Input features initialize Bank A.</text>
+<path d="M1128 365H1192" fill="none" stroke="#6245a3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1194 540H1161V203H707V264" fill="none" stroke="#6245a3" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M1161 540V637H707V602" fill="none" stroke="#6245a3" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="1190" y="650" fill="#6245a3" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Shared activation input to both columns</text>
+<rect x="40" y="738" width="1520" height="267" rx="11" fill="#ffffff" stroke="#d5dfeb"/>
+<text x="64" y="777" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="25" font-weight="700">Eight layer windows</text>
+<text x="64" y="813" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">Layer</text>
+<text x="64" y="867" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Read</text>
+<text x="64" y="924" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Write</text>
+<text x="196" y="813" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Window 0</text>
+<rect x="182" y="834" width="148" height="46" rx="7" fill="#e6f5f5" stroke="none"/>
+<text x="196" y="864" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank A</text>
+<rect x="182" y="891" width="148" height="46" rx="7" fill="#eee7fb" stroke="none"/>
+<text x="196" y="921" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank B</text>
+<text x="366" y="813" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Window 1</text>
+<rect x="352" y="834" width="148" height="46" rx="7" fill="#eee7fb" stroke="none"/>
+<text x="366" y="864" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank B</text>
+<rect x="352" y="891" width="148" height="46" rx="7" fill="#e6f5f5" stroke="none"/>
+<text x="366" y="921" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank A</text>
+<text x="536" y="813" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Window 2</text>
+<rect x="522" y="834" width="148" height="46" rx="7" fill="#e6f5f5" stroke="none"/>
+<text x="536" y="864" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank A</text>
+<rect x="522" y="891" width="148" height="46" rx="7" fill="#eee7fb" stroke="none"/>
+<text x="536" y="921" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank B</text>
+<text x="706" y="813" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Window 3</text>
+<rect x="692" y="834" width="148" height="46" rx="7" fill="#eee7fb" stroke="none"/>
+<text x="706" y="864" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank B</text>
+<rect x="692" y="891" width="148" height="46" rx="7" fill="#e6f5f5" stroke="none"/>
+<text x="706" y="921" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank A</text>
+<text x="876" y="813" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Window 4</text>
+<rect x="862" y="834" width="148" height="46" rx="7" fill="#e6f5f5" stroke="none"/>
+<text x="876" y="864" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank A</text>
+<rect x="862" y="891" width="148" height="46" rx="7" fill="#eee7fb" stroke="none"/>
+<text x="876" y="921" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank B</text>
+<text x="1046" y="813" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Window 5</text>
+<rect x="1032" y="834" width="148" height="46" rx="7" fill="#eee7fb" stroke="none"/>
+<text x="1046" y="864" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank B</text>
+<rect x="1032" y="891" width="148" height="46" rx="7" fill="#e6f5f5" stroke="none"/>
+<text x="1046" y="921" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank A</text>
+<text x="1216" y="813" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Window 6</text>
+<rect x="1202" y="834" width="148" height="46" rx="7" fill="#e6f5f5" stroke="none"/>
+<text x="1216" y="864" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank A</text>
+<rect x="1202" y="891" width="148" height="46" rx="7" fill="#eee7fb" stroke="none"/>
+<text x="1216" y="921" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank B</text>
+<text x="1386" y="813" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Window 7</text>
+<rect x="1372" y="834" width="148" height="46" rx="7" fill="#eee7fb" stroke="none"/>
+<text x="1386" y="864" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Bank B</text>
+<rect x="1372" y="891" width="148" height="46" rx="7" fill="#fff0e7" stroke="none"/>
+<text x="1386" y="921" fill="#142139" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="700">Logits</text>
+<text x="64" y="977" fill="#526580" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400">The just-written bank becomes the next read bank. Window 7 sends its results to the logit registers.</text>
+</svg>
