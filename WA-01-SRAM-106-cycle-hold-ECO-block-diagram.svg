@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1168" viewBox="0 0 1560 1168" font-family="DejaVu Sans,sans-serif">
+<title>WA-01 SRAM 106-cycle hold ECO block diagram</title>
+<desc>Nine added delay cells and their verified local source and sink pins. Marker numbers match the full-die layout.</desc>
+<rect x="0" y="0" width="1560" height="1168" rx="0" fill="#101624" stroke="none"/>
+<text x="45" y="62" fill="#eaf0fb" font-size="39" font-weight="700" text-anchor="start">WA-01 SRAM | Nine-cell hold ECO</text>
+<text x="46" y="101" fill="#b6c4db" font-size="21" font-weight="400" text-anchor="start">106-cycle schedule  ·  125 MHz  ·  2.700 × 2.700 mm  ·  IHP SG13G2</text>
+<rect x="40" y="126" width="1480" height="120" rx="8" fill="#1a2437" stroke="none"/>
+<path d="M530 144V228" stroke="#60728f" stroke-opacity=".5"/>
+<path d="M1030 144V228" stroke="#60728f" stroke-opacity=".5"/>
+<text x="62" y="162" fill="#b6c4db" font-size="16" font-weight="700" text-anchor="start">FAST-CORNER HOLD</text>
+<text x="62" y="209" fill="#ff8fc4" font-size="30" font-weight="700" text-anchor="start">42.8 ps → 83.4 ps</text>
+<text x="554" y="162" fill="#b6c4db" font-size="16" font-weight="700" text-anchor="start">SLOW-CORNER SETUP</text>
+<text x="554" y="209" fill="#eaf0fb" font-size="30" font-weight="700" text-anchor="start">1.0409 ns → 1.0535 ns</text>
+<text x="1055" y="162" fill="#b6c4db" font-size="16" font-weight="700" text-anchor="start">INSERTED CELL</text>
+<text x="1055" y="209" fill="#eaf0fb" font-size="26" font-weight="700" text-anchor="start">sg13g2_dlygate4sd3_1 × 9</text>
+<text x="48" y="292" fill="#eaf0fb" font-size="26" font-weight="700" text-anchor="start">Routed data branches</text>
+<text x="48" y="324" fill="#b6c4db" font-size="17" font-weight="400" text-anchor="start">H1–H9 match the layout callouts. Each pink block inserts non-inverting delay on the shown branch.</text>
+<rect x="41" y="348" width="1478" height="74" rx="8" fill="#192336" stroke="none"/>
+<text x="63" y="392" fill="#b6c4db" font-size="17" font-weight="700" text-anchor="start">Pair 6 reduction</text>
+<rect x="300" y="360" width="202" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="401.0" y="391" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_25697_/Y</text>
+<path d="M502 385H528 M522 380L528 385L522 390" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="536" y="360" width="202" height="50" rx="8" fill="#42263f" stroke="#ff8fc4"/>
+<text x="637.0" y="391" fill="#ff8fc4" font-size="17" font-weight="700" text-anchor="middle">H1 · hold8595</text>
+<path d="M738 385H764 M758 380L764 385L758 390" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="772" y="360" width="202" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="873.0" y="391" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_25699_/A → Y</text>
+<path d="M974 385H1000 M994 380L1000 385L994 390" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="1008" y="360" width="202" height="50" rx="8" fill="#42263f" stroke="#ff8fc4"/>
+<text x="1109.0" y="391" fill="#ff8fc4" font-size="17" font-weight="700" text-anchor="middle">H2 · hold8596</text>
+<path d="M1210 385H1236 M1230 380L1236 385L1230 390" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="1244" y="360" width="202" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="1345.0" y="391" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">pairs[6][1]/D</text>
+<rect x="41" y="439" width="1478" height="74" rx="8" fill="#151e30" stroke="none"/>
+<text x="63" y="483" fill="#b6c4db" font-size="17" font-weight="700" text-anchor="start">Product → pair stage</text>
+<rect x="300" y="451" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="490.0" y="482" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">product_sum_q[9][1]/Q</text>
+<path d="M680 476H706 M700 471L706 476L700 481" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="714" y="451" width="270" height="50" rx="8" fill="#42263f" stroke="#ff8fc4"/>
+<text x="849.0" y="482" fill="#ff8fc4" font-size="17" font-weight="700" text-anchor="middle">H3 · hold8597</text>
+<path d="M984 476H1010 M1004 471L1010 476L1004 481" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="1018" y="451" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="1208.0" y="482" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_25689_/B</text>
+<rect x="41" y="530" width="1478" height="74" rx="8" fill="#192336" stroke="none"/>
+<text x="63" y="574" fill="#b6c4db" font-size="17" font-weight="700" text-anchor="start">Pair 6 → reduction</text>
+<rect x="300" y="542" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="490.0" y="573" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">pairs[6][8]/Q</text>
+<path d="M680 567H706 M700 562L706 567L700 572" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="714" y="542" width="270" height="50" rx="8" fill="#42263f" stroke="#ff8fc4"/>
+<text x="849.0" y="573" fill="#ff8fc4" font-size="17" font-weight="700" text-anchor="middle">H4 · hold8598</text>
+<path d="M984 567H1010 M1004 562L1010 567L1004 572" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="1018" y="542" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="1208.0" y="573" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_26682_/B1</text>
+<rect x="41" y="621" width="1478" height="74" rx="8" fill="#151e30" stroke="none"/>
+<text x="63" y="665" fill="#b6c4db" font-size="17" font-weight="700" text-anchor="start">Pair 6 → reduction</text>
+<rect x="300" y="633" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="490.0" y="664" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">pairs[6][11]/Q</text>
+<path d="M680 658H706 M700 653L706 658L700 663" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="714" y="633" width="270" height="50" rx="8" fill="#42263f" stroke="#ff8fc4"/>
+<text x="849.0" y="664" fill="#ff8fc4" font-size="17" font-weight="700" text-anchor="middle">H5 · hold8600</text>
+<path d="M984 658H1010 M1004 653L1010 658L1004 663" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="1018" y="633" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="1208.0" y="664" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_26622_/B1</text>
+<rect x="41" y="712" width="1478" height="74" rx="8" fill="#192336" stroke="none"/>
+<text x="63" y="756" fill="#b6c4db" font-size="17" font-weight="700" text-anchor="start">Booth multiplier</text>
+<rect x="300" y="724" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="490.0" y="755" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">mul[15].booth[3].one_q/Q</text>
+<path d="M680 749H706 M700 744L706 749L700 754" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="714" y="724" width="270" height="50" rx="8" fill="#42263f" stroke="#ff8fc4"/>
+<text x="849.0" y="755" fill="#ff8fc4" font-size="17" font-weight="700" text-anchor="middle">H6 · hold8601</text>
+<path d="M984 749H1010 M1004 744L1010 749L1004 754" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="1018" y="724" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="1208.0" y="755" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_32966_/B</text>
+<rect x="41" y="803" width="1478" height="74" rx="8" fill="#151e30" stroke="none"/>
+<text x="63" y="847" fill="#b6c4db" font-size="17" font-weight="700" text-anchor="start">Mapped logic branch</text>
+<rect x="300" y="815" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="490.0" y="846" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_32970_/Y</text>
+<path d="M680 840H706 M700 835L706 840L700 845" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="714" y="815" width="270" height="50" rx="8" fill="#42263f" stroke="#ff8fc4"/>
+<text x="849.0" y="846" fill="#ff8fc4" font-size="17" font-weight="700" text-anchor="middle">H7 · hold8602</text>
+<path d="M984 840H1010 M1004 835L1010 840L1004 845" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="1018" y="815" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="1208.0" y="846" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_32971_/B</text>
+<rect x="41" y="894" width="1478" height="74" rx="8" fill="#192336" stroke="none"/>
+<text x="63" y="938" fill="#b6c4db" font-size="17" font-weight="700" text-anchor="start">Mapped logic branch</text>
+<rect x="300" y="906" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="490.0" y="937" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_33108_/Y</text>
+<path d="M680 931H706 M700 926L706 931L700 936" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="714" y="906" width="270" height="50" rx="8" fill="#42263f" stroke="#ff8fc4"/>
+<text x="849.0" y="937" fill="#ff8fc4" font-size="17" font-weight="700" text-anchor="middle">H8 · hold8604</text>
+<path d="M984 931H1010 M1004 926L1010 931L1004 936" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="1018" y="906" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="1208.0" y="937" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_33113_/A2</text>
+<rect x="41" y="985" width="1478" height="74" rx="8" fill="#151e30" stroke="none"/>
+<text x="63" y="1029" fill="#b6c4db" font-size="17" font-weight="700" text-anchor="start">Pair 6 → reduction</text>
+<rect x="300" y="997" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="490.0" y="1028" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">pairs[6][13]/Q</text>
+<path d="M680 1022H706 M700 1017L706 1022L700 1027" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="714" y="997" width="270" height="50" rx="8" fill="#42263f" stroke="#ff8fc4"/>
+<text x="849.0" y="1028" fill="#ff8fc4" font-size="17" font-weight="700" text-anchor="middle">H9 · hold8606</text>
+<path d="M984 1022H1010 M1004 1017L1010 1022L1004 1027" fill="none" stroke="#60728f" stroke-width="1.7"/>
+<rect x="1018" y="997" width="380" height="50" rx="8" fill="#243249" stroke="none"/>
+<text x="1208.0" y="1028" fill="#eaf0fb" font-size="17" font-weight="400" text-anchor="middle">_26582_/B1</text>
+<text x="48" y="1117" fill="#b6c4db" font-size="16" font-weight="400" text-anchor="start">Named registers are in paired-dot column 1. Mapped pin names are retained from the routed DEF.</text>
+<text x="48" y="1144" fill="#b6c4db" font-size="16" font-weight="400" text-anchor="start">Each row shows the modified branch. Other fanout on those nets is omitted.</text>
+</svg>
